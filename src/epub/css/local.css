@@ -21,9 +21,19 @@
 	margin-top: 1em;
 }
 
+p span.i1{
+	padding-left: 2em;
+	text-indent: -1em;
+}
+
 p span.i14{
 	padding-left: 15em;
 	text-indent: -1em;
+}
+
+span.elision{
+	margin: .5em;
+	margin-left: 3em;
 }
 /* End verse */
 
