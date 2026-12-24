@@ -104,7 +104,9 @@
 		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
 		<item href="text/on-infants-early-deaths.xhtml" id="on-infants-early-deaths.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-not-three-gods.xhtml" id="on-not-three-gods.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/on-pilgrimages.xhtml" id="on-pilgrimages.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-the-baptism-of-christ.xhtml" id="on-the-baptism-of-christ.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/on-the-faith.xhtml" id="on-the-faith.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-the-holy-spirit.xhtml" id="on-the-holy-spirit.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit.xhtml" id="on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-the-making-of-man.xhtml" id="on-the-making-of-man.xhtml" media-type="application/xhtml+xml"/>
@@ -119,14 +121,16 @@
 		<itemref idref="titlepage.xhtml"/>
 		<itemref idref="imprint.xhtml"/>
 		<itemref idref="on-virginity.xhtml"/>
+		<itemref idref="on-not-three-gods.xhtml"/>
+		<itemref idref="on-the-faith.xhtml"/>
+		<itemref idref="on-the-baptism-of-christ.xhtml"/>
 		<itemref idref="on-the-making-of-man.xhtml"/>
 		<itemref idref="on-the-soul-and-the-resurrection.xhtml"/>
-		<itemref idref="on-infants-early-deaths.xhtml"/>
-		<itemref idref="the-great-catechism.xhtml"/>
 		<itemref idref="on-the-holy-spirit.xhtml"/>
 		<itemref idref="on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit.xhtml"/>
-		<itemref idref="on-not-three-gods.xhtml"/>
-		<itemref idref="on-the-baptism-of-christ.xhtml"/>
+		<itemref idref="on-pilgrimages.xhtml"/>
+		<itemref idref="on-infants-early-deaths.xhtml"/>
+		<itemref idref="the-great-catechism.xhtml"/>
 		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
 		<itemref idref="uncopyright.xhtml"/>
